@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <b>Mobile Engineer</b> — native iOS &amp; Android, with a backend &amp; ML side.<br/>
-  Off the clock, I write <b>Rust</b> for fast, lean binaries. 🦀
+  Native iOS & Android, some backend & ML on the side.<br/>
+  I also write <b>Rust</b> for fun. 🦀
 </p>
 
 <p align="center">
@@ -37,4 +37,4 @@
 
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
 
-Fast, efficient Rust binaries — performance is the fun part.
+Small, fast binaries. That's the fun part.
